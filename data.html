@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Form TOLILO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📋 List Antrian TOLILO</h1>
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Email</th>
+          <th>Pesan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data akan diisi lewat JS -->
+      </tbody>
+    </table>
+
+    <div class="btn-group">
+      <button class="btn" onclick="clearData()">🗑️ Hapus Semua Data</button>
+      <a href="index.html" class="btn">⬅️ Kembali ke Home</a>
+    </div>
+  </div>
+
+  <script>
+    const savedData = JSON.parse(localStorage.getItem("formData")) || [];
+    const tbody = document.querySelector("#dataTable tbody");
+
+    if (savedData.length === 0) {
+      tbody.innerHTML = "<tr><td colspan='3' style='text-align:center;'>Belum ada data tersimpan.</td></tr>";
+    } else {
+      savedData.forEach(item => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>${item.name}</td>
+          <td>${item.email}</td>
+          <td>${item.message}</td>
+        `;
+        tbody.appendChild(row);
+      });
+    }
+
+    function clearData() {
+      localStorage.removeItem("formData");
+      alert("Semua data sudah dihapus!");
+      location.reload();
+    }
+  </script>
+</body>
+</html>

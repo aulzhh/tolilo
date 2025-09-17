@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOLILO Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">TOLILO</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#services">Layanan</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Nail Art Bold & Fun</h1>
+      <p>Tunjukkan sikapmu lewat ujung jarimu ✨</p>
+      <button class="btn" onclick="scrollToSection('contact')">Booking Sekarang</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about container">
+    <h2>Tentang Kami</h2>
+    <div class="about-content">
+      <p>
+        TOLILO adalah brand nail art dengan karakter unik, berani, dan menyenangkan.  
+        Kami hadir untuk kamu yang ingin tampil beda dan percaya diri.
+      </p>
+      <img src="https://via.placeholder.com/400x250" alt="Contoh nail art TOLILO">
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services container">
+    <h2>Layanan Kami</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Sticker Nails</h3>
+        <p>Sticker nail art dengan desain karakter unik.</p>
+      </div>
+      <div class="card">
+        <h3>Press-on Nails</h3>
+        <p>Nail art siap pakai, bisa custom sesuai gaya kamu.</p>
+      </div>
+      <div class="card">
+        <h3>Studio Session</h3>
+        <p>Pengerjaan langsung oleh nail artist profesional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact container">
+    <h2>Kontak Kami</h2>
+    <form id="contactForm" class="form-box">
+      <label for="name">Nama:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Pesan:</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit" class="btn">Kirim</button>
+    </form>
+    <div id="formResponse" class="response"></div>
+    <a href="data.html" class="btn">📋 Lihat List Antrian</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 TOLILO. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
